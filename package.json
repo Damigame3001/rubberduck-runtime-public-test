@@ -1,0 +1,13 @@
+{
+  "name": "rubberduck-runtime-public-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js HTTP app for RubberDuck runtime testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
